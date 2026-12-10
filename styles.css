@@ -1,0 +1,39 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #000000;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+#portraitCanvas,
+#glowCanvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+}
+
+#portraitCanvas {
+  z-index: 1;
+}
+
+#glowCanvas {
+  z-index: 2;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  filter: blur(8px);
+  opacity: 0.78;
+}
